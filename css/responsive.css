@@ -1,0 +1,270 @@
+/* =============================================
+   TABLET — up to 1024px
+   ============================================= */
+@media (max-width: 1024px) {
+  /* Nav bar */
+  nav,
+  nav.scrolled {
+    padding: 20px 32px;
+    background: #3b1f14;
+    box-shadow: none;
+  }
+
+  /* Full-screen overlay menu */
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: #3b1f14;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    z-index: 999;
+  }
+  .nav-links.open {
+    display: flex;
+  }
+  .nav-links a {
+    font-size: 20px;
+    color: var(--blue);
+    letter-spacing: 2px;
+  }
+  .hamburger {
+    display: flex;
+  }
+  .hamburger.open span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+  }
+  .hamburger.open span:nth-child(2) {
+    opacity: 0;
+  }
+  .hamburger.open span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+  section {
+    padding: 80px 32px 60px;
+  }
+  .logo-screen,
+  .hero {
+    padding: 80px 32px 60px;
+  }
+  footer {
+    padding: 48px 32px;
+  }
+
+  /* About */
+  .about-header {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    margin-bottom: 60px;
+  }
+
+  /* How I Work */
+  .how-i-work-header {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  /* Services */
+  .services-header {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    margin-bottom: 60px;
+  }
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Work */
+  .work-header {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    margin-bottom: 60px;
+  }
+  .work-image {
+    height: 300px;
+  }
+
+  /* Journal */
+  .journal-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Prevent horizontal overflow */
+  section,
+  .logo-screen,
+  .hero {
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+  .brands-list {
+    white-space: normal;
+    font-size: 15px;
+  }
+
+  /* Contact */
+  .contact-details {
+    gap: 40px;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+  }
+  .contact-item {
+    text-align: left;
+  }
+  .contact-item h3,
+  .contact-item a {
+    text-align: left;
+  }
+}
+
+/* =============================================
+   MOBILE — up to 767px
+   ============================================= */
+@media (max-width: 767px) {
+  /* Nav */
+  nav {
+    padding: 16px 20px;
+  }
+
+  /* Sections */
+  section {
+    padding: 80px 20px 56px;
+    min-height: auto;
+  }
+  .logo-screen {
+    min-height: 100vh;
+    padding: 80px 20px 56px;
+    align-items: center;
+  }
+  .hero {
+    min-height: 100vh;
+    padding: 80px 20px 56px;
+  }
+  footer {
+    padding: 40px 20px;
+  }
+
+  /* Logo */
+  .logo-display {
+    max-width: 260px;
+  }
+
+  /* Hero */
+  .hero-tagline-image {
+    max-width: 100%;
+    margin-bottom: 32px;
+  }
+  .hero-description {
+    font-size: 15px;
+    max-width: 100%;
+  }
+
+  /* About */
+  .section-label {
+    margin-bottom: 40px;
+  }
+  .about-header {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    margin-bottom: 0;
+  }
+  .about p {
+    font-size: 15px;
+  }
+
+  /* How I Work */
+  .how-i-work-header {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .how-i-work p {
+    font-size: 15px;
+  }
+
+  /* Services */
+  .services-header {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    margin-bottom: 40px;
+  }
+  .services-subtitle {
+    font-size: 15px;
+  }
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+  .service-card {
+    padding: 32px 20px;
+  }
+
+  /* Work */
+  .work {
+    padding-bottom: 80px;
+  }
+  .work-header {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    margin-bottom: 40px;
+  }
+  .work-subtitle {
+    font-size: 15px;
+  }
+  .work-carousel-container {
+    margin-bottom: 48px;
+  }
+  .work-image {
+    height: 200px;
+  }
+  .brands-list {
+    white-space: normal;
+    font-size: 14px;
+    line-height: 2;
+  }
+
+  /* Journal */
+  .journal-header {
+    margin-bottom: 32px;
+  }
+  .journal-filters {
+    gap: 10px;
+    margin-bottom: 32px;
+  }
+  .filter-btn {
+    padding: 10px 16px;
+    font-size: 11px;
+  }
+  .journal-grid {
+    grid-template-columns: 1fr;
+  }
+  .journal-card {
+    padding: 32px 20px;
+    min-height: auto;
+  }
+
+  /* Contact */
+  .contact-heading-image {
+    margin-bottom: 48px;
+  }
+  .contact-details {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 28px;
+    justify-content: flex-start;
+  }
+  .contact-item {
+    text-align: left;
+  }
+  .contact-item h3,
+  .contact-item a {
+    text-align: left;
+    font-size: 17px;
+  }
+}
